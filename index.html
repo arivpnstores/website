@@ -5,10 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>PT RAJA SERVER PREMIUM - Solusi Server Terdepan</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="enhancements.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
+    <div class="page-loader" aria-hidden="true"><span></span></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="particle-field" aria-hidden="true"></div>
     <!-- Navigation Header -->
     <nav class="navbar">
         <div class="nav-container">
@@ -51,10 +56,13 @@
                 </div>
             </div>
             <div class="hero-image">
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
                 <div class="floating-card">
+                    <span class="live-badge"><span></span> SYSTEM ONLINE</span>
                     <i class="fas fa-server"></i>
                     <h3>Server Premium</h3>
-                    <p>99.9% Uptime</p>
+                    <p>99.9% Uptime <b>•</b> Latency rendah</p>
                 </div>
             </div>
         </div>
@@ -171,8 +179,8 @@
                         <span class="price-period">/transaksi</span>
                     </div>
                     <a href="https://order.rajaserver.web.id" class="service-whatsapp" target="_blank" rel="noopener noreferrer">
-                        <i class="fab fa-telegram"></i>
-                        Order via Bot
+                        <i class="fas fa-globe"></i>
+                        Order di Website
                     </a>
                 </div>
 
@@ -278,6 +286,16 @@
     </a>
 
     <script>
+        // Create lightweight animated particles (no library needed)
+        const particleField = document.querySelector('.particle-field');
+        for (let i = 0; i < 34; i++) {
+            const particle = document.createElement('i');
+            particle.style.setProperty('--x', `${Math.random() * 100}%`);
+            particle.style.setProperty('--delay', `${Math.random() * 8}s`);
+            particle.style.setProperty('--size', `${Math.random() * 3 + 1}px`);
+            particleField.appendChild(particle);
+        }
+
         // Smooth scrolling for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
