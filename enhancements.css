@@ -12,7 +12,7 @@ body { background: #070b1c; }
 .particle-field { position: fixed; inset: 0; pointer-events: none; z-index: 1; overflow: hidden; }
 .particle-field i { position: absolute; left: var(--x); bottom: -10px; width: var(--size); height: var(--size); background: var(--cyan); border-radius: 50%; opacity: .55; animation: rise 9s var(--delay) linear infinite; }
 @keyframes rise { to { transform: translateY(-110vh) translateX(60px); opacity: 0; } }
-.navbar, .navbar.scrolled { background: rgba(7,11,28,.92) !important; border-bottom: 1px solid #ffffff12; box-shadow: 0 8px 30px #0003; }
+.navbar, .navbar.scrolled { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important; border-bottom: 1px solid #ffffff30; box-shadow: 0 8px 30px #0003; }
 .nav-logo, .nav-link { color: #eef2ff !important; } .nav-link:hover { color: var(--cyan) !important; }
 .hero-content, .hero-stats, .container, .footer { position: relative; z-index: 2; }
 .gradient-text { background: transparent !important; background-image: none !important; color: #67e8f9 !important; -webkit-text-fill-color: #67e8f9 !important; text-shadow: 0 0 24px rgba(103, 232, 249, .25); animation: none; }
