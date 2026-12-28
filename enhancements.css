@@ -15,7 +15,7 @@ body { background: #070b1c; }
 .navbar { background: rgba(7,11,28,.68); border-bottom: 1px solid #ffffff12; box-shadow: 0 8px 30px #0003; }
 .nav-logo, .nav-link { color: #eef2ff; } .nav-link:hover { color: var(--cyan); }
 .hero-content, .hero-stats, .container, .footer { position: relative; z-index: 2; }
-.gradient-text { background: linear-gradient(100deg, #fff, #67e8f9 45%, #c4b5fd); background-size: 200%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; animation: shimmer 5s ease infinite; }
+.gradient-text { background: linear-gradient(100deg, #ffffff, #67e8f9 45%, #c4b5fd); background-size: 200%; color: #67e8f9 !important; -webkit-text-fill-color: #67e8f9 !important; text-shadow: 0 0 24px rgba(103, 232, 249, .25); animation: shimmer 5s ease infinite; }
 @keyframes shimmer { 50% { background-position: 100%; } }
 .floating-card { position: relative; min-width: 280px; background: linear-gradient(145deg, #ffffff20, #ffffff08); box-shadow: 0 25px 80px #0006, inset 0 1px #ffffff30; }
 .live-badge { display: inline-flex; align-items: center; gap: 7px; font-size: .7rem; letter-spacing: 1px; color: #86efac; margin-bottom: 20px; } .live-badge span { width: 7px; height: 7px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 12px #4ade80; animation: blink 1.2s infinite; }
